@@ -2,5 +2,5 @@
 
 ## Agenda
 
-- Brief neuroglancer showcase (#Jordao)
-- Python SLURM API discussion --- if there's enough time, not that important (#Jordao)
+- Brief neuroglancer showcase (Jordao)
+- Python SLURM API discussion --- if there's enough time, not that important (Jordao)
