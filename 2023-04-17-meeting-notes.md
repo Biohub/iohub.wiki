@@ -2,7 +2,8 @@
 
 ## From last time
 
-- Python SLURM API discussion (Jordao)
+- ~~Python SLURM API discussion (Jordao)~~
+
 
 ## Agenda
 
