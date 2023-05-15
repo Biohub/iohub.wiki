@@ -5,3 +5,4 @@
 ## Agenda
 
 - Add OpenCell/TIC dataset reader (Soorya)
+- Docs license (#130)
