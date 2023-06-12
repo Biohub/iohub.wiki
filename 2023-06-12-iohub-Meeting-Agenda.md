@@ -3,7 +3,7 @@
 ## Agenda
 
 - PR #132 discussion:
-  - is write only ok for unified API?
+  - is read only ok for unified API?
   - dask arrays will be padded using their current lazy interface
   - zarr will use the **experimental** view API in read-only mode.
   - check if @jordao did report zarr bug upstream.
